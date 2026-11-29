@@ -42,5 +42,16 @@
       "🏦 Coins left on an exchange are held by them, like Lesson 3's custodial wallet. Moving them to your own wallet means you hold the keys.",
       "🔐 If you keep coins on one, lock the account with 2FA. That's exactly what AI hackers look for."
     ]
+  },
+  {
+    "number": 5,
+    "title": "DCA",
+    "date": "2026-11-29",
+    "bullets": [
+      "📅 DCA means buying the same dollar amount on a schedule, like $20 every Friday, no matter the price.",
+      "📉 When price is low, your $20 buys more. When it's high, it buys less. It evens out over time.",
+      "🎯 You don't have to guess the exact bottom of a dip (Lesson 1).",
+      "🧘 Pick an amount you won't miss and stick to the plan, even when Fear & Greed says Extreme Fear."
+    ]
   }
 ]
