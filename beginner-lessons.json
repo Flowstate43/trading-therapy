@@ -53,5 +53,16 @@
       "🎯 You don't have to guess the exact bottom of a dip (Lesson 1).",
       "🧘 Pick an amount you won't miss and stick to the plan, even when Fear & Greed says Extreme Fear."
     ]
+  },
+  {
+    "number": 6,
+    "title": "Market cap",
+    "date": "2026-11-30",
+    "bullets": [
+      "🧮 Market cap = price × how many coins exist. It shows a coin's total size, not just its price tag.",
+      "🪙 A coin priced at a fraction of a penny can still be \"bigger\" than a $50 coin if it has trillions of coins. Cheap price doesn't mean cheap coin.",
+      "👑 Dominance is Bitcoin's share of all crypto. On Nov 30, 2026 it was about 58.6%, so more than half of all crypto value is BTC.",
+      "🧘 When dominance rises in a selloff, it often means money is hiding in Bitcoin over smaller coins."
+    ]
   }
 ]
