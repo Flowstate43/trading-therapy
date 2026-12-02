@@ -75,5 +75,16 @@
       "🧠 A big drop doesn't always mean something is broken. Sometimes it's just the ride.",
       "🪙 Only put in what you can sit through a 20-30% drop with, so the swings don't force you to sell."
     ]
+  },
+  {
+    "number": 8,
+    "title": "Stop losses",
+    "date": "2026-12-02",
+    "bullets": [
+      "🛑 A stop loss is an order that sells for you if price falls to a level you pick.",
+      "🧮 Example: buy BTC near $60,000, set a stop at $56,000, and your loss is capped near $4,000 per coin if it keeps falling.",
+      "⚠️ The catch: in a choppy market (Lesson 7), price can dip, hit your stop, then bounce right back without you.",
+      "📍 Put stops below real support, not right at it, and pick the level before you buy."
+    ]
   }
 ]
