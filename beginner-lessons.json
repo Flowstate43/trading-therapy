@@ -86,5 +86,16 @@
       "⚠️ The catch: in a choppy market (Lesson 7), price can dip, hit your stop, then bounce right back without you.",
       "📍 Put stops below real support, not right at it, and pick the level before you buy."
     ]
+  },
+  {
+    "number": 9,
+    "title": "Common crypto scams",
+    "date": "2026-12-03",
+    "bullets": [
+      "🚨 Scammers love scary news days. After the Dec 3, 2026 quantum scare, watch for fake \"move your coins to a quantum-safe wallet now\" messages.",
+      "🙅 Real support will never DM you first or ask for your seed phrase (Lesson 3).",
+      "🎁 \"Send 1 BTC, get 2 back\" is always a scam, even with a famous face on it.",
+      "🔍 Slow down, type the website yourself, and never click links in urgent messages."
+    ]
   }
 ]
