@@ -97,5 +97,16 @@
       "🎁 \"Send 1 BTC, get 2 back\" is always a scam, even with a famous face on it.",
       "🔍 Slow down, type the website yourself, and never click links in urgent messages."
     ]
+  },
+  {
+    "number": 10,
+    "title": "The Bitcoin halving",
+    "date": "2026-12-04",
+    "bullets": [
+      "✂️ About every 4 years, the number of new bitcoins made each block gets cut in half. That's the halving.",
+      "⛏️ The last one was April 2024 (3.125 BTC per block now). The next is expected around 2028.",
+      "🔒 Fewer new coins plus the 21M cap (Lesson 2) is why people call Bitcoin scarce.",
+      "⚠️ A halving is not a guaranteed pump. BTC still fell to a two-year low in Dec 2026, so size small and plan (Lesson 7)."
+    ]
   }
 ]
