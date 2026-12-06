@@ -119,5 +119,16 @@
       "🔗 They often move together. On Dec 5, 2026, both dropped about 19%.",
       "⚠️ Moving together does not mean they are the same thing. Learn what each one does before you buy it."
     ]
+  },
+  {
+    "number": 12,
+    "title": "Leverage and liquidations",
+    "date": "2026-12-06",
+    "bullets": [
+      "💸 Leverage means trading with borrowed money, so a small move becomes a big win or a big loss.",
+      "⚠️ If price moves far enough against you, the exchange closes your trade for you. That is a liquidation, and that money is gone.",
+      "🔄 The week of Dec 6, 2026 showed both sides: the Dec 4 drop wiped out leveraged buyers, and the Dec 6 jump wiped out $115M in bets against Bitcoin.",
+      "🛡️ Coins you own outright can't be liquidated. Beginners: skip leverage and size so you can sit through swings (Lesson 7)."
+    ]
   }
 ]
