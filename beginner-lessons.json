@@ -130,5 +130,16 @@
       "🔄 The week of Dec 6, 2026 showed both sides: the Dec 4 drop wiped out leveraged buyers, and the Dec 6 jump wiped out $115M in bets against Bitcoin.",
       "🛡️ Coins you own outright can't be liquidated. Beginners: skip leverage and size so you can sit through swings (Lesson 7)."
     ]
+  },
+  {
+    "number": 13,
+    "title": "Stablecoins",
+    "date": "2026-12-07",
+    "bullets": [
+      "💵 A stablecoin is a crypto coin built to stay worth $1, like USDT or USDC.",
+      "🏦 The big ones say each coin is backed by cash and short-term US government bonds held in reserve.",
+      "🛟 On scary days, many traders swap into stablecoins to step out of the swings without leaving crypto.",
+      "⚠️ Not risk-free: a stablecoin can lose its $1 peg (TerraUSD collapsed in May 2022), and it isn't bank-insured. Stick to the big, well-known ones."
+    ]
   }
 ]
