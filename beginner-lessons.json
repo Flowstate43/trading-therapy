@@ -141,5 +141,16 @@
       "🛟 On scary days, many traders swap into stablecoins to step out of the swings without leaving crypto.",
       "⚠️ Not risk-free: a stablecoin can lose its $1 peg (TerraUSD collapsed in May 2022), and it isn't bank-insured. Stick to the big, well-known ones."
     ]
+  },
+  {
+    "number": 14,
+    "title": "Bitcoin ETFs",
+    "date": "2026-12-08",
+    "bullets": [
+      "📦 A Bitcoin ETF is a fund that holds Bitcoin for you. You buy shares of it in a regular brokerage account, like a stock.",
+      "🔑 Easy, but you don't hold the coins or keys yourself (Lesson 3), and the fund charges a small yearly fee.",
+      "🌊 \"Inflows\" means new money came into the funds; \"outflows\" means money left. On Dec 7, $214M came in after three days of outflows.",
+      "⚠️ One day of flows isn't a trend, and ETF shares still rise and fall with Bitcoin itself."
+    ]
   }
 ]
