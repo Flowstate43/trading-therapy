@@ -152,5 +152,16 @@
       "🌊 \"Inflows\" means new money came into the funds; \"outflows\" means money left. On Dec 7, $214M came in after three days of outflows.",
       "⚠️ One day of flows isn't a trend, and ETF shares still rise and fall with Bitcoin itself."
     ]
+  },
+  {
+    "number": 15,
+    "title": "Reading support and resistance",
+    "date": "2026-12-09",
+    "bullets": [
+      "🧱 Support is a price \"floor\" where buyers have stepped in before. Resistance is a \"ceiling\" where sellers have shown up.",
+      "📏 On Dec 9, BTC's floor was ~$46,830 and its ceiling was ~$50,000. Round numbers like $50K often act as ceilings.",
+      "🔁 When price closes above a ceiling, that old ceiling often becomes the new floor. A quick poke above that falls back doesn't count.",
+      "⚠️ These are zones, not exact lines, and they can break. That's why stop losses (Lesson 8) go a bit below support, not right on it."
+    ]
   }
 ]
