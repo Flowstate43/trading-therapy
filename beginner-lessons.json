@@ -163,5 +163,16 @@
       "🔁 When price closes above a ceiling, that old ceiling often becomes the new floor. A quick poke above that falls back doesn't count.",
       "⚠️ These are zones, not exact lines, and they can break. That's why stop losses (Lesson 8) go a bit below support, not right on it."
     ]
+  },
+  {
+    "number": 16,
+    "title": "Bull vs bear markets",
+    "date": "2026-12-10",
+    "bullets": [
+      "🐂 A bull market is when prices trend up for months. A bear market is when they trend down for months.",
+      "📏 A common rule of thumb: a 20% drop from a peak gets called bear territory. BTC fell about 37% from ~$64,600 (Nov 23) to ~$40,830 (Dec 5).",
+      "⏳ These phases can last a long time. The 2022 crypto bear market ran about a year.",
+      "🧘 One red week isn't a bear market, and one green day isn't a new bull. Zoom out to weeks and months before deciding which one you're in."
+    ]
   }
 ]
