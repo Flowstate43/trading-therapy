@@ -174,5 +174,16 @@
       "⏳ These phases can last a long time. The 2022 crypto bear market ran about a year.",
       "🧘 One red week isn't a bear market, and one green day isn't a new bull. Zoom out to weeks and months before deciding which one you're in."
     ]
+  },
+  {
+    "number": 17,
+    "title": "RSI and \"oversold\"",
+    "date": "2026-12-11",
+    "bullets": [
+      "📈 RSI (Relative Strength Index) is a 0-100 score of how hard and fast a price has been bought or sold lately.",
+      "🔻 Under 30 is called \"oversold\" (sold very hard). Over 70 is \"overbought\" (bought very hard).",
+      "📊 In a report out Dec 11, CoinShares put Bitcoin's RSI at 13, its lowest since 2018.",
+      "🧘 Oversold doesn't mean \"buy now.\" Price can stay oversold for a while. It tells you selling got extreme, not that the bottom is in."
+    ]
   }
 ]
