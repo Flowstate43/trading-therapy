@@ -185,5 +185,16 @@
       "📊 In a report out Dec 11, CoinShares put Bitcoin's RSI at 13, its lowest since 2018.",
       "🧘 Oversold doesn't mean \"buy now.\" Price can stay oversold for a while. It tells you selling got extreme, not that the bottom is in."
     ]
+  },
+  {
+    "number": 18,
+    "title": "Public and private keys",
+    "date": "2026-12-12",
+    "bullets": [
+      "🔑 Your private key is the secret that lets you spend your coins. Your seed phrase backs it up, so never share either one.",
+      "📬 Your public key is the part others can see. Your address is made from it, so people can send you coins.",
+      "🧮 Right now it's practically impossible to work out a private key from a public key. That math is what keeps coins safe.",
+      "⚛️ The quantum worry: a future powerful quantum computer might crack that math. Coins whose public key is already visible on-chain (about a third of BTC, per Chainalysis) would be first in line, which is why some holders are moving coins."
+    ]
   }
 ]
