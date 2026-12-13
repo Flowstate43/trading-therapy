@@ -196,5 +196,16 @@
       "🧮 Right now it's practically impossible to work out a private key from a public key. That math is what keeps coins safe.",
       "⚛️ The quantum worry: a future powerful quantum computer might crack that math. Coins whose public key is already visible on-chain (about a third of BTC, per Chainalysis) would be first in line, which is why some holders are moving coins."
     ]
+  },
+  {
+    "number": 19,
+    "title": "Your cost basis",
+    "date": "2026-12-13",
+    "bullets": [
+      "💵 Your cost basis is the average price you paid for your coins, fees included.",
+      "🧮 Example: $100 at $50,000 plus $100 at $40,000 gives you an average of about $44,400, not $45,000, because your second $100 bought more coin.",
+      "📍 Price above your cost basis means you're up. Below it means you're down, but it's only a loss on paper until you sell.",
+      "🔁 This is why DCA (Lesson 5) helps: buying on red days pulls your average down. The Dec 13 theme (Bitcoin's MVRV at 0.93) is the same idea for all Bitcoin holders at once."
+    ]
   }
 ]
