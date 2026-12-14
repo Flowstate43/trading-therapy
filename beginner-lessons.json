@@ -207,5 +207,16 @@
       "📍 Price above your cost basis means you're up. Below it means you're down, but it's only a loss on paper until you sell.",
       "🔁 This is why DCA (Lesson 5) helps: buying on red days pulls your average down. The Dec 13 theme (Bitcoin's MVRV at 0.93) is the same idea for all Bitcoin holders at once."
     ]
+  },
+  {
+    "number": 20,
+    "title": "Who's holding your coins?",
+    "date": "2026-12-14",
+    "bullets": [
+      "🏦 When an app or exchange holds your coins, you're trusting that company to stay healthy. That trust is called counterparty risk.",
+      "🚪 If the company runs out of cash, it can freeze withdrawals, and you wait in line with everyone else it owes, like Bamboo's users in Dec 2026.",
+      "🔑 Coins in your own wallet (Lesson 3) don't depend on any company staying open. The trade-off: you alone guard the seed phrase.",
+      "✅ Simple habit: buy on a big, well-known exchange (Lesson 4), and don't leave more there than you could stand to have stuck."
+    ]
   }
 ]
