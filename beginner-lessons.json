@@ -218,5 +218,16 @@
       "🔑 Coins in your own wallet (Lesson 3) don't depend on any company staying open. The trade-off: you alone guard the seed phrase.",
       "✅ Simple habit: buy on a big, well-known exchange (Lesson 4), and don't leave more there than you could stand to have stuck."
     ]
+  },
+  {
+    "number": 21,
+    "title": "Why people sell at a loss in December",
+    "date": "2026-12-15",
+    "bullets": [
+      "🧾 Tax-loss harvesting means selling something for less than you paid (your cost basis, Lesson 19) to lock in the loss.",
+      "💡 Why? In the US, realized losses can offset gains on your taxes. Analysts named year-end tax selling as one reason for Bitcoin's mid-December 2026 dip.",
+      "⏰ To count for a tax year, the sale has to happen by Dec 31.",
+      "⚠️ Tax rules are personal and they change. Talk to a tax pro before selling just for a tax reason."
+    ]
   }
 ]
