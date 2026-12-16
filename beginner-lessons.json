@@ -229,5 +229,16 @@
       "⏰ To count for a tax year, the sale has to happen by Dec 31.",
       "⚠️ Tax rules are personal and they change. Talk to a tax pro before selling just for a tax reason."
     ]
+  },
+  {
+    "number": 22,
+    "title": "Whales: why people watch the big wallets",
+    "date": "2026-12-16",
+    "bullets": [
+      "🐋 A \"whale\" is a wallet or company holding enough coins to move the price when it buys or sells big.",
+      "🔍 Blockchains are public, so anyone can watch big wallets. Analyst @alicharts said whales added 45,931 BTC over five days in mid-December 2026, near $44K.",
+      "⚠️ Whale data can fool you. Coins shuffling between an exchange's own wallets can look like buying, and those numbers haven't been confirmed by other sources.",
+      "🧠 Use it as one clue, not a signal to copy. Whales can be wrong too, and they can afford losses you can't."
+    ]
   }
 ]
