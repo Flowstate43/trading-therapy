@@ -240,5 +240,16 @@
       "⚠️ Whale data can fool you. Coins shuffling between an exchange's own wallets can look like buying, and those numbers haven't been confirmed by other sources.",
       "🧠 Use it as one clue, not a signal to copy. Whales can be wrong too, and they can afford losses you can't."
     ]
+  },
+  {
+    "number": 23,
+    "title": "Why a strong dollar can weigh on Bitcoin",
+    "date": "2026-12-17",
+    "bullets": [
+      "💵 The \"dollar index\" (DXY) measures the US dollar against other big currencies like the euro and yen.",
+      "📊 It hit 106.5 in mid-December 2026, its highest since early 2025 (CryptoQuant via Crypto Briefing).",
+      "🔄 Bitcoin has often moved the opposite way. When the dollar gets stronger, money tends to pull back from riskier bets like crypto.",
+      "🧠 It's one clue about the weather, not a crystal ball. Watch it alongside things like ETF flows, not by itself."
+    ]
   }
 ]
