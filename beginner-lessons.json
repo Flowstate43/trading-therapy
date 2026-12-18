@@ -251,5 +251,16 @@
       "🔄 Bitcoin has often moved the opposite way. When the dollar gets stronger, money tends to pull back from riskier bets like crypto.",
       "🧠 It's one clue about the weather, not a crystal ball. Watch it alongside things like ETF flows, not by itself."
     ]
+  },
+  {
+    "number": 24,
+    "title": "Fresh wallet addresses (why not to reuse one)",
+    "date": "2026-12-18",
+    "bullets": [
+      "📬 When someone sends crypto to a brand-new address, only the address is visible on-chain — your public key stays hidden.",
+      "✍️ The moment you send coins out from that address, your wallet signs the transaction and reveals your public key.",
+      "🛡️ That's why security researchers suggest moving long-term coins to a fresh address and leaving it untouched (builds on Lesson 18 on public and private keys).",
+      "👀 Bonus: using a fresh address also boosts privacy, since anyone looking up an old address can't as easily link all your payments together."
+    ]
   }
 ]
