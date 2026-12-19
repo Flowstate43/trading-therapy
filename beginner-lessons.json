@@ -262,5 +262,16 @@
       "🛡️ That's why security researchers suggest moving long-term coins to a fresh address and leaving it untouched (builds on Lesson 18 on public and private keys).",
       "👀 Bonus: using a fresh address also boosts privacy, since anyone looking up an old address can't as easily link all your payments together."
     ]
+  },
+  {
+    "number": 25,
+    "title": "Shorting and short squeezes",
+    "date": "2026-12-19",
+    "bullets": [
+      "📉 \"Shorting\" means betting a coin's price will go down — you borrow it, sell it now, and hope to buy it back cheaper later.",
+      "⚠️ If price jumps instead, you lose money fast, and if you used leverage (Lesson 12), the exchange can force-buy your coins back.",
+      "🚀 A \"short squeeze\" happens when lots of forced buybacks pile on at once and push price even higher — like Dec 19, 2026, when $313M in BTC and ETH shorts got wiped out as Bitcoin topped $47K.",
+      "🧠 Squeezes can spark sharp green candles, but they often fade once the forced buying stops, so don't mistake a squeeze for an all-clear."
+    ]
   }
 ]
