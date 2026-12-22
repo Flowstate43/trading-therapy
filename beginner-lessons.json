@@ -273,5 +273,16 @@
       "🚀 A \"short squeeze\" happens when lots of forced buybacks pile on at once and push price even higher — like Dec 19, 2026, when $313M in BTC and ETH shorts got wiped out as Bitcoin topped $47K.",
       "🧠 Squeezes can spark sharp green candles, but they often fade once the forced buying stops, so don't mistake a squeeze for an all-clear."
     ]
+  },
+  {
+    "number": 26,
+    "title": "Crypto bridges (and why hackers target them)",
+    "date": "2026-12-22",
+    "bullets": [
+      "🌉 Different blockchains (like Bitcoin, Ethereum, or Solana from Lesson 11) don't naturally talk to each other — a \"bridge\" is a tool that moves tokens from one chain to another.",
+      "🏦 Most bridges work by locking your coins in a giant shared vault on one chain and issuing matching tokens on the other.",
+      "🎯 Because those vaults hold millions in one place — and rely on complex code or admin keys — bridges are one of hackers' favorite targets, as seen in the Dec 19–21, 2026 weekend exploits of Gala ($5.8M) and Velo ($1.65M).",
+      "🛡️ Beginner rule: stick to simple spot coins on major networks until you're comfortable, and if you ever use a bridge, move only what you need and don't park funds there."
+    ]
   }
 ]
