@@ -284,5 +284,16 @@
       "🎯 Because those vaults hold millions in one place — and rely on complex code or admin keys — bridges are one of hackers' favorite targets, as seen in the Dec 19–21, 2026 weekend exploits of Gala ($5.8M) and Velo ($1.65M).",
       "🛡️ Beginner rule: stick to simple spot coins on major networks until you're comfortable, and if you ever use a bridge, move only what you need and don't park funds there."
     ]
+  },
+  {
+    "number": 27,
+    "title": "Privacy coins (and why Bitcoin isn't anonymous)",
+    "date": "2026-12-23",
+    "bullets": [
+      "👀 Bitcoin is public, not anonymous — anyone can see every wallet address and transfer on the blockchain (which is how people track whales from Lesson 22).",
+      "🕶️ Privacy coins like Zcash (which jumped ~20% on Dec 23, 2026 after Anthropic praised its cryptography) use extra math to hide who sent money, who received it, and how much.",
+      "⚖️ The trade-off: stronger privacy can protect users, but it also draws tougher rules — some major exchanges restrict or delist privacy coins.",
+      "🧭 Beginner rule: never assume a regular crypto transfer is private, and check whether a coin is widely supported on regulated exchanges before buying."
+    ]
   }
 ]
