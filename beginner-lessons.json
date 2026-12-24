@@ -295,5 +295,16 @@
       "⚖️ The trade-off: stronger privacy can protect users, but it also draws tougher rules — some major exchanges restrict or delist privacy coins.",
       "🧭 Beginner rule: never assume a regular crypto transfer is private, and check whether a coin is widely supported on regulated exchanges before buying."
     ]
+  },
+  {
+    "number": 28,
+    "title": "Liquidity (and why holiday markets swing harder)",
+    "date": "2026-12-24",
+    "bullets": [
+      "💧 \"Liquidity\" is how many buyers and sellers are waiting to trade near the current price.",
+      "🌊 On busy weekdays, Bitcoin has deep liquidity, so normal orders barely move it. On weekends, late nights, or holidays like Christmas Eve, fewer traders are active — \"thin\" liquidity means smaller orders can push prices up or down much faster.",
+      "🎢 That is why sudden holiday moves often look dramatic and can snap back once normal trading returns — tying right into volatility from Lesson 7 and why tight stop losses from Lesson 8 can get tripped.",
+      "🧭 Beginner rule: don't chase sudden holiday or weekend spikes, and stick to your regular plan instead of panic-buying or selling in a thin market."
+    ]
   }
 ]
