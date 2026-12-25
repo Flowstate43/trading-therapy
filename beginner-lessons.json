@@ -306,5 +306,16 @@
       "🎢 That is why sudden holiday moves often look dramatic and can snap back once normal trading returns — tying right into volatility from Lesson 7 and why tight stop losses from Lesson 8 can get tripped.",
       "🧭 Beginner rule: don't chase sudden holiday or weekend spikes, and stick to your regular plan instead of panic-buying or selling in a thin market."
     ]
+  },
+  {
+    "number": 29,
+    "title": "Two-factor authentication (2FA) — and why SMS isn't enough",
+    "date": "2026-12-25",
+    "bullets": [
+      "🔐 Two-factor authentication (2FA) adds a second lock on your exchange or email login — a password alone isn't enough when hackers can run automated attacks for pennies.",
+      "📱 Text-message (SMS) codes are the weakest kind of 2FA. Scammers can trick your phone carrier into moving your number to their SIM card (\"SIM swapping\") and grab those codes.",
+      "🛡️ An authenticator app (like Google Authenticator or Authy) or a physical security key creates one-time codes on your device instead of over your phone number, making accounts much harder to hijack.",
+      "🧭 Beginner rule: turn on app-based 2FA on your crypto exchange AND the email tied to it, and save your backup recovery codes offline."
+    ]
   }
 ]
