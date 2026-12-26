@@ -317,5 +317,16 @@
       "🛡️ An authenticator app (like Google Authenticator or Authy) or a physical security key creates one-time codes on your device instead of over your phone number, making accounts much harder to hijack.",
       "🧭 Beginner rule: turn on app-based 2FA on your crypto exchange AND the email tied to it, and save your backup recovery codes offline."
     ]
+  },
+  {
+    "number": 30,
+    "title": "Hot wallets vs. cold wallets",
+    "date": "2026-12-26",
+    "bullets": [
+      "🔥 A hot wallet stays connected to the internet — like a phone app, browser extension, or exchange account. It's fast and handy for buying, selling, or moving small amounts.",
+      "🧊 A cold wallet keeps your private keys completely offline on a dedicated hardware device (like Ledger, Trezor, or Tangem). Hackers can't reach it over the internet, even if your computer gets malware.",
+      "⚖️ Think of a hot wallet like cash in your pocket and a cold wallet like a home safe. Major exchange bugs (like the Dec 2026 Coinbase exploit) and nearly $9B in 2026 crypto thefts show why keeping everything online carries extra risk.",
+      "🧭 Beginner rule: only keep spending or trading money in hot wallets or exchanges — move long-term savings to cold storage once the amount would hurt to lose."
+    ]
   }
 ]
