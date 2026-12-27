@@ -328,5 +328,16 @@
       "⚖️ Think of a hot wallet like cash in your pocket and a cold wallet like a home safe. Major exchange bugs (like the Dec 2026 Coinbase exploit) and nearly $9B in 2026 crypto thefts show why keeping everything online carries extra risk.",
       "🧭 Beginner rule: only keep spending or trading money in hot wallets or exchanges — move long-term savings to cold storage once the amount would hurt to lose."
     ]
+  },
+  {
+    "number": 31,
+    "title": "Mining difficulty (and why it just dropped)",
+    "date": "2026-12-27",
+    "bullets": [
+      "⛏️ Bitcoin miners run powerful computers that race to add the next block of transactions and earn new BTC (the reward that gets cut in the halving, see Lesson 10).",
+      "⚙️ About every two weeks (every 2,016 blocks), the network automatically adjusts how hard that race is, so a new block keeps coming roughly every 10 minutes.",
+      "📉 On Dec 27, 2026, difficulty fell 5.94%, the second cut in a row, a sign some miners have switched machines off.",
+      "🧭 Beginner takeaway: difficulty is a health check on the network, not a price signal. Bitcoin keeps running whether miners come or go."
+    ]
   }
 ]
