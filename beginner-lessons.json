@@ -339,5 +339,16 @@
       "📉 On Dec 27, 2026, difficulty fell 5.94%, the second cut in a row, a sign some miners have switched machines off.",
       "🧭 Beginner takeaway: difficulty is a health check on the network, not a price signal. Bitcoin keeps running whether miners come or go."
     ]
+  },
+  {
+    "number": 32,
+    "title": "Supply overhang (why a big pile of coins can weigh on price)",
+    "date": "2026-12-29",
+    "bullets": [
+      "📦 A \"supply overhang\" is a big pile of coins everyone knows could hit the market someday, like the leftover BTC from Mt. Gox, the exchange that collapsed in 2014.",
+      "😬 Even before anything is sold, traders can get nervous and sell first, which can push the price down.",
+      "🔍 Blockchains are public (see Lesson 22 on whales), so anyone can watch these wallets. Moving coins to a new address is not the same as selling them.",
+      "🧭 Beginner takeaway: watch whether the coins land on an exchange, but don't panic-sell just because an old wallet woke up."
+    ]
   }
 ]
