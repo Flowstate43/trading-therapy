@@ -350,5 +350,16 @@
       "🔍 Blockchains are public (see Lesson 22 on whales), so anyone can watch these wallets. Moving coins to a new address is not the same as selling them.",
       "🧭 Beginner takeaway: watch whether the coins land on an exchange, but don't panic-sell just because an old wallet woke up."
     ]
+  },
+  {
+    "number": 33,
+    "title": "Proof of reserves (can your exchange cover your coins?)",
+    "date": "2026-12-30",
+    "bullets": [
+      "🧾 A \"proof of reserves\" report is an exchange showing it holds at least as much crypto as it owes its customers.",
+      "🇧🇷 Brasil Bitcoin's first one, dated Dec 10, listed 67.33 BTC held vs 66.16 BTC owed to customers (per SpaceMoney via CoinMarketCap).",
+      "⚠️ It's a snapshot of one day. It can't stop a hack later, and it may not show everything the exchange owes.",
+      "🧭 Beginner takeaway: proof of reserves is a good sign, not a guarantee. Same rule as Lesson 20: coins on an exchange mean trusting the company."
+    ]
   }
 ]
