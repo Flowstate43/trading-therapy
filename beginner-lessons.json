@@ -361,5 +361,16 @@
       "⚠️ It's a snapshot of one day. It can't stop a hack later, and it may not show everything the exchange owes.",
       "🧭 Beginner takeaway: proof of reserves is a good sign, not a guarantee. Same rule as Lesson 20: coins on an exchange mean trusting the company."
     ]
+  },
+  {
+    "number": 34,
+    "title": "Loss math (why climbing back is harder than falling)",
+    "date": "2026-12-31",
+    "bullets": [
+      "📉 When a coin falls, it needs a BIGGER % gain just to get back to where it was.",
+      "🧮 Example: $100 drops 50% to $50. To get back to $100 you need +100%, not +50%.",
+      "🟠 Bitcoin closed 2025 near $87,509 (Yahoo Finance via MLQ.ai). From about $50,900 it would need roughly +72% to get back there.",
+      "🧭 Beginner takeaway: avoiding big losses matters more than chasing big wins. That's why we keep stop losses (see Lesson 8 on stop losses) and size small."
+    ]
   }
 ]
