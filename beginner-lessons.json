@@ -372,5 +372,16 @@
       "🟠 Bitcoin closed 2025 near $87,509 (Yahoo Finance via MLQ.ai). From about $50,900 it would need roughly +72% to get back there.",
       "🧭 Beginner takeaway: avoiding big losses matters more than chasing big wins. That's why we keep stop losses (see Lesson 8 on stop losses) and size small."
     ]
+  },
+  {
+    "number": 35,
+    "title": "Candles (red vs green, and zooming out)",
+    "date": "2027-01-01",
+    "bullets": [
+      "🕯️ A candle shows price over one window of time: where it opened, where it closed, and the high and low in between.",
+      "🟥 Red candle = it closed lower than it opened. 🟩 Green candle = it closed higher.",
+      "🟠 Zoom out to yearly candles: Bitcoin was about $93,400 on New Year's Day 2025, $87,575 in 2026 and $49,331 on Jan 1, 2027 (CoinGecko). That's two red years in a row.",
+      "🧭 Beginner takeaway: one candle is one slice of time, not the whole story. Check the daily, weekly and yearly view before reacting, and pair it with support and resistance (Lesson 15)."
+    ]
   }
 ]
